@@ -2,6 +2,8 @@
 
 A high-performance backend API gateway and data translation pipeline built with **Python**, **FastAPI**, and **Asynchronous HTTPX**, designed to normalize legacy structured data formats for modern LLM agent ingestion.
 
+It ingests a legacy flat file, which is unstructured and ambiguous, and translates it into JSON. 
+
 ## Overview
 Legacy infrastructure such as older mainframes and enterprise nose tend to export messy and unformatted text streams that aren't compatible with modern AI processing loops, making it difficult or impossible to understand it's input.  **LegacyPipe** acts as an intermediary middleware layer that takes in raw legacy data, structures the normalization schema, and securely bridges the payload to asynchronous AI agents for anomaly detection and automated health reporting. 
 

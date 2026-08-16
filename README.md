@@ -1,0 +1,25 @@
+# LegacyPipe Gateway 🚀
+
+A high-performance backend API gateway and data translation pipeline built with **Python**, **FastAPI**, and **Asynchronous HTTPX**, designed to normalize legacy structured data formats for modern LLM agent ingestion.
+
+## Overview
+Legacy infrastructure (such as older mainframe and enterprise nodes) frequently exports rigid, unformatted text streams that are incompatible with modern AI processing loops. **LegacyPipe** acts as an intermediary middleware layer that ingests raw legacy logs, structures the normalization schema, and securely bridges the payload to asynchronous AI agents for anomaly detection and automated health reporting.
+
+## Key Architecture & Features
+- **FastAPI Core:** Utilizes asynchronous routing to handle high-throughput backend requests with minimal latency.
+- **Pydantic Validation:** Strictly types and validates incoming payload structures to prevent malformed data injection.
+- **Asynchronous AI Integration:** Leverages `httpx` to execute non-blocking outbound requests to LLM endpoints (OpenAI/Anthropic) for dynamic log inspection.
+- **Built-in Interactive Docs:** Automatically generates Swagger UI (`/docs`) for live system health testing and endpoint execution.
+
+## Tech Stack
+- **Language:** Python 3.10+
+- **Framework:** FastAPI, Uvicorn
+- **Networking:** Async HTTPX
+- **Data Validation:** Pydantic
+
+## Getting Started Locally
+
+1. **Clone the repository:**
+   ```bash
+   git clone [https://github.com/corozco8/Legacy-Pipe-Python-.git](https://github.com/corozco8/Legacy-Pipe-Python-.git)
+   cd Legacy-Pipe-Python-
